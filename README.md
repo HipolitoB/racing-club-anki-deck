@@ -1,9 +1,8 @@
-# Racing Club Championships Anki Deck Generator
+# `racing-club-anki-deck` — Racing Club Championships Anki `.apkg` Builder
 
-Zero-dependency Python 3.12 stdlib generator compiling **Racing Club de Avellaneda** official football championships (Primera División titles, Copas Nacionales, Copa Libertadores 1967, Intercontinental 1967, Supercopa 1988, Copa Sudamericana 2024, and Recopa Sudamericana 2025) into a clean `.apkg` Anki deck.
+Zero-dependency Python standard-library generator that compiles an `18`-card Anki spaced-repetition deck (`.apkg`) covering Racing Club de Avellaneda championships, verified with unit tests (`2/2`) and CI.
 
-## Build Deck & Run Tests
-```powershell
-python build_racing_deck.py --output Racing_Club_Championships.apkg
+## Run Tests
+```bash
 python -m unittest discover -s tests -v
 ```
